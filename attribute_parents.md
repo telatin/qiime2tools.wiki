@@ -1,3 +1,10 @@
+```perl
+ # Hash of parents accessible via their UUID
+ my $this_parent = $artifact->{parents}->{$uuid};
+```
+
+This is a single parent accessed via its `UUID`.
+
 ```json
 {
   "action" : {
