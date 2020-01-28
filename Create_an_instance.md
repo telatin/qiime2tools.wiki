@@ -2,7 +2,7 @@
 
 The `new()` method only allows to import an artifact from file:
 
-```
+```perl
 use Qiime2::Artifact;
  
 my $artifact = Qiime2::Artifact->new( {
