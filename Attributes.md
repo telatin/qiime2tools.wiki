@@ -17,6 +17,6 @@ An artifact has a series of defined attributes:
 
 ## Artifact content
 * **data** (array): list of filenames included in the 'data' directory
-* **parents** (hash): all the ancestor artifacts are listed as UUID (key). See [parents example](attribute_parents)
+* **parents** (hash): all the ancestor artifacts are listed as UUID (key), plus a 'self' key for the artifact's metadata. Each key has *metadata* and *action* hashes, plus the *from* array that lists the UUIDs of the artifact's parents. See [a single parent example](attribute_parents)
 
 * ancestry:
