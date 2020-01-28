@@ -19,4 +19,4 @@ An artifact has a series of defined attributes:
 * **data** (array): list of filenames included in the 'data' directory
 * **parents** (hash): all the ancestor artifacts are listed as UUID (key), plus a 'self' key for the artifact's metadata. Each key has *metadata* and *action* hashes, plus the *from* array that lists the UUIDs of the artifact's parents. See [a single parent example](attribute_parents)
 
-* ancestry:
+* **ancestry** (array): array of lists. `$array[0]` contains the UUID of the artifact (self), `$array[1]` its generators and so and forth up to `$array[-1]` containing the (furthest) original artifact.
