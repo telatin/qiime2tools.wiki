@@ -13,7 +13,10 @@ An artifact has a series of defined attributes:
 * **version**: Qiime2 framework used to create the artifact
 * **archive**: Artifact archive version
 * **imported**: True if the artifact is a primary artifact (imported from files, not derived from another artifact).
-* visualization: true if the artifact is a visualization
-* data (array):
-* parents:
+* **visualization**: true if the artifact is a visualization
+
+## Artifact content
+* **data** (array): list of filenames included in the 'data' directory
+* **parents** (hash): all the ancestor artifacts are listed as UUID (key). See [parents example](attribute_parents)
+
 * ancestry:
